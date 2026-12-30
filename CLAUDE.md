@@ -5,6 +5,13 @@
 - Test: `sh tests/run.sh`. It needs Podman or Docker, and runs mocked scenarios under busybox ash.
 - Lint: `shellcheck -s sh roaming-setup.sh`
 
+## Where Claude runs
+
+Claude Code runs only in an isolated environment: a VM or a machine set aside for it, never a
+workstation or other everyday machine. Don't suggest starting a session there. For work that targets
+such a machine, prepare and check what you can here, then give the user the exact commands, checks
+and rollback to run by hand.
+
 ## Gotchas
 
 - `roaming-setup.sh` runs on the router under busybox ash, with only default OpenWrt packages, so no bash-isms.

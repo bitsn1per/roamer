@@ -7,6 +7,7 @@ versions follow `VERSION` in `roaming-setup.sh`.
 
 ### Added
 
+- `CLAUDE.md` says where Claude Code may run: only in a VM or a machine set aside for it.
 - `stack.yaml`, listing the ids from the [tech-stack](https://github.com/bitsn1per/tech-stack)
   catalog that this repo uses to build, test and run.
 
